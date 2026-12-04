@@ -92,7 +92,14 @@ SimVM.Luau is based on the source code of [FreeSO](https://github.com/riperiperi
 FreeSO is licensed under MPL-2.0. Files ported from FreeSO stay under MPL-2.0 and must name the FreeSO file they are based on in a header comment, for example:
 
 ```lua
--- Based on FreeSO: <path of the original file>/VMThread.cs (MPL-2.0)
+  --[=[
+      This Source Code Form is subject to the terms of the
+      Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed
+      with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
+      
+      Based on FreeSO (MPL-2.0):
+         <path of the original file>
+  ]=]
 ```
 
 ## License
